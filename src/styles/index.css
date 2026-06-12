@@ -1,0 +1,281 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.cabecalho {
+    background-color: rgb(5, 58, 5);
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 20px;
+}
+
+.logo {
+    height: 150px;
+    width: auto;
+    max-width: 100%;
+    margin: 0 0 8px;
+}
+
+.pesquisa {
+    height: 32px;
+    width: min(300px, 90vw);
+    border-radius: 15px;
+}
+
+.imguser {
+    height: 60px;
+    margin-top: 10px;
+}
+
+.arealink {
+    background-color: rgb(5, 58, 5);
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 0;
+}
+.area2link{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.links {
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: "Montserrat", sans-serif;
+}
+.areainformacoes {
+    background-color: #896B0B;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 30px 10px;
+}
+.banner5 {
+    width: 100%;
+
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 15px;
+    object-fit: cover;
+}
+.card1 {
+    background-color: darkgreen;
+    width: min(90vw, 380px);
+    height: 420px;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.imgcard1 {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    height: 260px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+.textoigreja,
+.textoartista,
+.textobanda {
+    font-size: 1rem;
+    text-align: center;
+    line-height: 1.4;
+    color: #f4f4f4;
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+.linkigreja,
+.linkartista,
+.linkbanda {
+    background-color: #896B0B;
+    border-radius: 15px;
+    color: black;
+    width: 100px;
+    height: 60px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+}
+
+
+
+
+
+
+.imgcard2 {
+    width: 100%;
+    height: 260px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.imgcard3 {
+    width: 100%;
+    height: 260px;
+    border-radius: 15px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+
+
+
+
+
+
+
+
+/* fimareainfor */
+/* arealocais */
+.arealocaisrecomendados {
+    background-color: #896B0B;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 10px;
+}
+.cardlocal1,
+.cardlocal2,
+.cardlocal3 {
+    background-color: darkgreen;
+    width: min(80vw, 360px);
+    min-height: 320px;
+    border-radius: 15px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+.cardlocal1 img,
+.cardlocal2 img,
+.cardlocal3 img {
+    display: block;
+    margin: 0 auto;
+    width: 240px;
+    max-width: 90%;
+    height: auto;
+    border-radius: 12px;
+}
+.cardlocal1 p,
+.cardlocal2 p,
+.cardlocal3 p {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #f4f4f4;
+    margin: 0;
+    text-align: center;
+}
+/* arealocais */
+
+/* arealinhadotempo */
+/* fimarealinhadotempo */
+
+/* curiosidades */
+.areacuriosidades {
+    background-color: #896B0B;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 10px;
+}
+.cardcuriosidade {
+    background-color: darkgreen;
+    width: min(90vw, 380px);
+    min-height: 300px;
+    border-radius: 15px;
+}
+footer {
+    padding: 1.5rem 2rem;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    background-color: #978035;
+    border-style: solid;
+    border-right: none;
+    border-left: none;
+    border-bottom: none;
+}
+.links-footer {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: min(50%, 480px);
+    min-height: 3rem;
+    flex-wrap: wrap;
+}
+.links-footer img {
+    width: clamp(28px, 2.5vw, 44px);
+    height: auto;
+}
+#instagram {
+    width: clamp(30px, 2.85vw, 48px);
+}
+.copyrigth {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(14px, 2.4vw, 20px);
+}
+
+@media (max-width: 768px) {
+    .cabecalho {
+        justify-content: center;
+    }
+
+    .arealink {
+        gap: 10px;
+    }
+
+    .links {
+        font-size: 16px;
+    }
+
+    .card1,
+    .cardcuriosidade,
+    .cardlocal1,
+    .cardlocal2,
+    .cardlocal3 {
+        width: min(95vw, 380px);
+    }
+}

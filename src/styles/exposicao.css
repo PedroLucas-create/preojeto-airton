@@ -1,0 +1,177 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+body {
+    min-height: 100vh;
+    font-family: "Montserrat", sans-serif;
+}
+.cabecalho{
+    background-color: darkgreen;
+    height: 22vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.logo{
+    height: 150px;
+}
+.btn-voltar-header{
+    position: absolute;
+    left: 2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    border: none;
+    width: min(8vw, 80px);
+    height: min(8vh, 64px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.img-btn-header{
+    width: min(3.5vw, 40px);
+}
+/* FIMCABECALHO */
+
+/* areaexpo */
+.areaexposicao{
+    background-color: #896B0B;
+    min-height: 60vh;
+    width: 100%;
+    padding: 20px 0;
+}
+.areaexposicao h1 {
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    color: black;
+    margin-bottom: 20px;
+}
+.imgbanner{
+    width: 100%;
+    max-width: 1300px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 15px;
+    object-fit: cover;
+}
+/* areadestaques */
+.areadestaques{
+    margin-top: 5px;
+    background-color: #896B0B;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+}
+.cards{
+    background-color: darkgreen;
+    width: min(90%, 1200px);
+    border-radius: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.imgcard{
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    object-fit: cover;
+}
+.textocards{
+    flex: 1;
+    margin: 0;
+    font-size: 1.3rem;
+    line-height: 1.6;
+    color: black;
+}
+
+/* areacuriosidades */
+.areacuriosidades{
+    background-color: #896B0B;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+}
+.cardscuriosidades{
+    background-color: darkgreen;
+    min-height: 400px;
+    width: min(30%, 340px);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.cardscuriosidades img{
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* fimcuriosidades */
+/* footer */
+footer{
+    padding: 1.5rem 2rem;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    background-color: #978035;
+    border-style: solid;
+    border-right: none;
+    border-left: none;
+    border-bottom: none;
+}
+.links-footer{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: min(50%, 480px);
+    min-height: 3rem;
+    flex-wrap: wrap;
+}
+.links-footer img{
+    width: clamp(28px, 2.5vw, 44px);
+    height: auto;
+}
+#instagram{
+    width: clamp(30px, 2.85vw, 48px);
+}
+.copyrigth{
+    font-family:  "Montserrat", sans-serif;
+    font-size: clamp(14px, 2.4vw, 20px);
+}
+
+@media (max-width: 800px) {
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .textocards {
+        font-size: 1rem;
+    }
+    .cardscuriosidades {
+        width: min(90%, 340px);
+    }
+}
